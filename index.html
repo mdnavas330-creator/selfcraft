@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d1b">
+<meta name="description" content="SELFCRAFT AI turns ideas into project plans and starter code.">
+<title>SELFCRAFT AI — Build. Test. Evolve.</title>
+<style>
+:root{--bg:#070b16;--panel:#0d1426;--panel2:#111c32;--line:#24314b;--text:#edf3ff;--muted:#91a0bb;--cyan:#59dcff;--blue:#6c82ff;--green:#58e0b0;--red:#ff8585}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#172b55 0%,transparent 65%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.wrap{max-width:1260px;margin:auto;padding:0 20px}
+header{height:72px;border-bottom:1px solid #1b2941;background:#080d1bdc;backdrop-filter:blur(16px);position:sticky;top:0;z-index:5}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:.08em}.logo{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;color:#07101e;font-weight:900}.pill{border:1px solid #2b4263;color:#a9eaff;padding:6px 10px;border-radius:99px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.hero{padding:42px 0 24px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:.2em;font-weight:800}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-.045em;margin:10px 0}.gradient{background:linear-gradient(90deg,#fff,#8fe8ff 48%,#8d9cff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:690px;margin:0}
+.layout{display:grid;grid-template-columns:330px minmax(0,1fr);gap:16px;padding-bottom:50px}.card{background:linear-gradient(160deg,#111b30,#0b1222);border:1px solid var(--line);border-radius:18px;padding:18px;min-width:0}.card h2{font-size:16px;margin:0}.muted{color:var(--muted);font-size:12px}.label{display:block;color:#c7d5ec;font-size:12px;font-weight:700;margin:15px 0 7px}textarea,input,select{width:100%;background:#080f1e;border:1px solid #293956;border-radius:11px;color:var(--text);padding:11px;outline:none}textarea{min-height:145px;resize:vertical}textarea:focus,input:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #59dcff17}.btn{border:1px solid var(--line);background:#121d33;color:var(--text);border-radius:11px;padding:10px 13px;font-weight:700}.btn.primary{border:0;background:linear-gradient(110deg,#55dfff,#7484ff);color:#07101e}.btn:disabled{opacity:.55;cursor:wait}.btn.full{width:100%;margin-top:13px}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}.chip{background:#101d33;border:1px solid #293956;border-radius:99px;padding:6px 9px;color:#b9c8df;font-size:11px}.status{font-size:11px;color:var(--green)}.topline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.tabs{display:flex;gap:6px;flex-wrap:wrap}.tab{padding:7px 10px;border:1px solid #2a3954;background:#0a1221;color:#aebed6;border-radius:9px;font-size:11px}.tab.active{color:#06101e;background:var(--cyan);border-color:var(--cyan);font-weight:800}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pane{min-width:0}.paneHead{display:flex;justify-content:space-between;align-items:center;margin:0 0 8px}.paneHead strong{font-size:13px}.code{width:100%;height:340px;white-space:pre;overflow:auto;resize:vertical;font:12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;background:#070d19;border:1px solid #263653;border-radius:11px;padding:12px;color:#cde4ff}.preview{height:340px;width:100%;background:white;border:1px solid #263653;border-radius:11px}.empty{height:100%;display:grid;place-items:center;text-align:center;color:#8b9ab2;padding:20px}.bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.history{display:flex;flex-direction:column;gap:7px;margin-top:10px}.history button{width:100%;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#0a1221;border:1px solid #25334c;color:#bdcbe0;border-radius:9px;padding:9px;font-size:12px}.notice{border:1px solid #594c2b;background:#211d13;color:#e8d7a7;border-radius:11px;padding:10px 12px;font-size:11px;margin-top:13px}.message{font-size:12px;margin-top:9px;min-height:18px;color:var(--muted)}.message.error{color:var(--red)}.message.ok{color:var(--green)}.hidden{display:none!important}footer{border-top:1px solid #1c2940;padding:20px 0;color:var(--muted);font-size:11px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.work{grid-template-columns:1fr}.code,.preview{height:280px}.hero{padding-top:30px}}@media(max-width:480px){.wrap{padding:0 12px}.card{padding:14px}.hero h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand"><div class="logo">S</div><span>SELFCRAFT <span style="color:var(--cyan)">AI</span></span></div><span class="pill">Phase 3 · AI Builder</span></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">BUILD · TEST · EVOLVE</div><h1>From your idea to <span class="gradient">starter code.</span></h1><p>Describe a website or small web app. The connected AI creates a project outline and starter files. Preview, edit and download your work.</p></section>
+<section class="layout">
+<aside class="card">
+ <div class="topline"><div><h2>Project Studio</h2><div class="muted">Tell the builder what to make</div></div><span class="status">● READY</span></div>
+ <label class="label" for="idea">Your project idea</label>
+ <textarea id="idea" placeholder="Build a simple appointment booking website for a salon. Include services, opening hours and a booking form."></textarea>
+ <div class="chips"><button class="chip" data-prompt="Create a responsive portfolio website for a freelance designer with project cards and a contact section.">Portfolio</button><button class="chip" data-prompt="Create a small bakery website with menu cards, opening hours and a WhatsApp order link placeholder.">Bakery</button><button class="chip" data-prompt="Create a task manager web app where I can add, complete and delete tasks.">Task manager</button></div>
+ <label class="label" for="kind">Project type</label><select id="kind"><option>Website</option><option>Web app</option><option>Landing page</option><option>Business tool</option></select>
+ <label class="label" for="style">Design style</label><select id="style"><option>Premium dark blue</option><option>Clean light</option><option>Minimal</option><option>Colourful</option></select>
+ <button class="btn primary full" id="generate">Generate with AI →</button>
+ <div class="message" id="message" aria-live="polite">Connect the Worker backend to enable real AI generation.</div>
+ <div class="notice">Privacy: your prompt is sent to your configured Cloudflare Worker and AI provider. Do not enter passwords, payment details or private personal data.</div>
+ <div style="margin-top:22px"><div class="topline"><h2>Saved projects</h2><button class="btn" id="clearHistory" style="font-size:10px;padding:6px 8px">Clear</button></div><div class="history" id="history"><span class="muted">No saved projects yet.</span></div></div>
+</aside>
+<section class="card">
+ <div class="topline"><div><h2 id="projectTitle">Your workspace</h2><div class="muted" id="projectMeta">Generated files will appear here</div></div><span class="pill">LOCAL PREVIEW</span></div>
+ <div class="tabs"><button class="tab active" data-tab="preview">Preview</button><button class="tab" data-tab="html">HTML</button><button class="tab" data-tab="css">CSS</button><button class="tab" data-tab="js">JavaScript</button><button class="tab" data-tab="plan">Plan</button></div>
+ <div style="margin-top:12px" id="tabPreview"><iframe class="preview" id="frame" title="Generated project preview" sandbox="allow-scripts"></iframe></div>
+ <div style="margin-top:12px" id="tabCode" class="hidden"><textarea class="code" id="code" spellcheck="false"></textarea><div class="bar"><button class="btn" id="applyCode">Apply edits to preview</button><button class="btn" id="copyCode">Copy code</button></div></div>
+ <div style="margin-top:12px" id="tabPlan" class="hidden"><div class="code" id="plan" style="white-space:pre-wrap;font-family:inherit"></div></div>
+ <div class="bar"><button class="btn primary" id="download" disabled>Download project files ↓</button><button class="btn" id="save" disabled>Save project</button><button class="btn" id="refresh" disabled>Refresh preview</button></div>
+ <div style="border-top:1px solid #263653;margin-top:17px;padding-top:15px">
+  <div class="topline"><div><h2>AI Improve</h2><div class="muted">Ask for a change to your current project</div></div><span class="pill">ITERATE</span></div>
+  <textarea id="changeRequest" style="min-height:82px" placeholder="Example: Add a mobile navigation menu and a testimonials section."></textarea>
+  <button class="btn primary" id="improve" disabled style="margin-top:9px">Improve this project →</button>
+ </div>
+</section>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SELFCRAFT AI · Early access MVP · Built with a Cloudflare Worker and Workers AI.</div></footer>
+<script>
+const $=s=>document.querySelector(s);
+let current={title:"",html:"",css:"",js:"",plan:""};
+let activeTab="preview";
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>$('#idea').value=b.dataset.prompt));
+function msg(t,type=""){const el=$('#message');el.textContent=t;el.className='message '+type;}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function setTab(tab){activeTab=tab;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));$('#tabPreview').classList.toggle('hidden',tab!=='preview');$('#tabCode').classList.toggle('hidden',!['html','css','js'].includes(tab));$('#tabPlan').classList.toggle('hidden',tab!=='plan');if(['html','css','js'].includes(tab)){const key=tab;$('#code').value=current[key]||'';}}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
+function render(){const doc=current.html.replace(/<\/head>/i,`<style>${current.css}</style></head>`).replace(/<\/body>/i,`<script>${current.js.replace(/<\/script/gi,'<\\/script')}<\/script></body>`);$('#frame').srcdoc=doc;$('#projectTitle').textContent=current.title||'Your workspace';$('#projectMeta').textContent='AI-generated starter · Preview runs locally';$('#plan').textContent=current.plan;['download','save','refresh','improve'].forEach(x=>$('#'+x).disabled=false);if(['html','css','js'].includes(activeTab))$('#code').value=current[activeTab];}
+function parseResponse(raw){let s=raw.trim().replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/,'');let a=s.indexOf('{'),b=s.lastIndexOf('}');if(a>=0&&b>a)s=s.slice(a,b+1);return JSON.parse(s);}
+$('#generate').addEventListener('click',async()=>{
+ const idea=$('#idea').value.trim();if(!idea){msg('Please describe your idea first.','error');return;}
+ const btn=$('#generate');btn.disabled=true;btn.textContent='Creating your project…';msg('AI is working. This can take a little time.');
+ try{
+  const res=await fetch('/api/generate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({idea,kind:$('#kind').value,style:$('#style').value})});
+  const data=await res.json();if(!res.ok)throw new Error(data.error||'AI request failed.');
+  const out=data.result||data;current={title:String(out.title||'My project').slice(0,90),html:String(out.html||''),css:String(out.css||''),js:String(out.js||''),plan:String(out.plan||'')};
+  if(!current.html||!current.css)throw new Error('The AI response was incomplete. Please try again.');
+  render();setTab('preview');msg('Project generated successfully. Preview it, edit files and download.','ok');
+ }catch(e){msg(e.message.includes('Failed to fetch')?'Cannot reach the AI backend yet. Deploy the Worker and connect Workers AI first.':e.message,'error');}
+ finally{btn.disabled=false;btn.textContent='Generate with AI →';}
+});
+$('#improve').addEventListener('click',async()=>{
+ const change=$('#changeRequest').value.trim();
+ if(!change){msg('Describe the change you want first.','error');return;}
+ if(!current.html){msg('Generate or open a project before improving it.','error');return;}
+ const btn=$('#improve');btn.disabled=true;btn.textContent='Improving project…';msg('AI is updating your files. Please wait.');
+ try{
+  const res=await fetch('/api/improve',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({change,project:current})});
+  const data=await res.json();if(!res.ok)throw new Error(data.error||'Improvement failed.');
+  const out=data.result||data;
+  current={title:String(out.title||current.title).slice(0,90),html:String(out.html||''),css:String(out.css||''),js:String(out.js||''),plan:String(out.plan||current.plan)};
+  if(!current.html||!current.css)throw new Error('The AI response was incomplete. Please try again.');
+  render();setTab('preview');$('#changeRequest').value='';msg('Project updated. Review the preview and save a new version.','ok');
+ }catch(e){msg(e.message.includes('Failed to fetch')?'Cannot reach the AI backend. Check that the Phase 3 Worker is deployed.':e.message,'error');}
+ finally{btn.disabled=false;btn.textContent='Improve this project →';}
+});
+function downloadFile(name,content,type='text/plain'){const a=document.createElement('a');const u=URL.createObjectURL(new Blob([content],{type}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1200);}
+$('#download').addEventListener('click',()=>{if(!current.html)return;downloadFile('index.html',current.html,'text/html');downloadFile('style.css',current.css,'text/css');downloadFile('script.js',current.js,'text/javascript');downloadFile('README.txt',`SELFCRAFT AI PROJECT\n${current.title}\n\n${current.plan}\n\nOpen index.html in a browser. Review and test before publishing.\n`);});
+$('#refresh').addEventListener('click',render);
+$('#save').addEventListener('click',()=>{const list=JSON.parse(localStorage.getItem('selfcraft_projects')||'[]');list.unshift({...current,id:Date.now()});localStorage.setItem('selfcraft_projects',JSON.stringify(list.slice(0,12)));drawHistory();msg('Project saved in this browser.','ok');});
+function drawHistory(){const list=JSON.parse(localStorage.getItem('selfcraft_projects')||'[]');$('#history').innerHTML=list.length?list.map((p,i)=>`<button data-index="${i}">${esc(p.title||'Untitled project')}</button>`).join(''):'<span class="muted">No saved projects yet.</span>';$('#history').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const p=list[Number(b.dataset.index)];current={title:p.title,html:p.html,css:p.css,js:p.js,plan:p.plan};render();setTab('preview');msg('Saved project opened.','ok');}));}
+$('#clearHistory').addEventListener('click',()=>{if(confirm('Delete saved projects from this browser?')){localStorage.removeItem('selfcraft_projects');drawHistory();}});
+$('#applyCode').addEventListener('click',()=>{if(['html','css','js'].includes(activeTab)){current[activeTab]=$('#code').value;render();setTab('preview');msg('Edits applied to preview.','ok');}});
+$('#copyCode').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#code').value);msg('Code copied.','ok');}catch{msg('Copy is not available in this browser.','error');}});
+drawHistory();
+</script>
+</body></html>
